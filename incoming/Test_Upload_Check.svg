@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1700" viewBox="0 0 1200 1700">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset="1" stop-color="#172b45"/></linearGradient></defs>
+<rect width="1200" height="1700" fill="url(#bg)"/>
+<rect x="70" y="70" width="1060" height="1560" rx="34" fill="none" stroke="#38bdf8" stroke-width="4"/>
+<text x="120" y="260" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="42" letter-spacing="8">VOCABULARY ARCHIVE</text>
+<text x="120" y="540" fill="#f8fafc" font-family="Arial,sans-serif" font-size="94" font-weight="700">TEST IMAGE</text>
+<text x="120" y="660" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="48">B5 portrait preview</text>
+<line x1="120" y1="760" x2="1080" y2="760" stroke="#38bdf8" stroke-width="3"/>
+<text x="120" y="900" fill="#f8fafc" font-family="Arial,sans-serif" font-size="58">upload workflow check</text>
+<text x="120" y="1010" fill="#94a3b8" font-family="Arial,sans-serif" font-size="38">Preview · pagination · date badge</text>
+<text x="120" y="1480" fill="#7dd3fc" font-family="Arial,sans-serif" font-size="36">Seirin-Liu.github.io</text>
+</svg>
