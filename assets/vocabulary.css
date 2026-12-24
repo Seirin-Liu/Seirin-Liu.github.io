@@ -33,3 +33,13 @@ aside b{color:var(--fg)}aside p{margin:5px 0 0}
 .footer-avatar{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid var(--border);box-shadow:0 5px 18px #0008}
 @media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){header{padding:0 14px}header span{font-size:11px}main{padding:35px 0}.hero{padding:24px 18px}.filters{flex-direction:column}.grid{grid-template-columns:1fr}.preview-image{height:230px}}
+
+/* Original generation date printed over each preview */
+.preview-link{position:relative;display:block;isolation:isolate}
+.image-date{position:absolute;left:10px;bottom:10px;z-index:2;padding:6px 10px;border:1px solid rgba(125,211,252,.35);border-radius:7px;background:rgba(5,10,20,.88);color:#e5e7eb;font-size:12px;font-weight:700;letter-spacing:.02em;backdrop-filter:blur(8px);pointer-events:none}
+.generated-date{margin:9px 0 0!important;color:#9ca3af!important;font-size:12px!important}
+.preview-image{max-width:100%;height:250px;object-fit:contain}
+@media(max-width:900px){main{width:min(100% - 36px,760px);padding:38px 0 54px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.hero{padding:28px}}
+@media(max-width:600px){header{height:auto;min-height:58px;padding:10px 14px;gap:10px}header .brand{font-size:15px}header span{font-size:10px;text-align:right;line-height:1.4}main{width:calc(100% - 28px);padding:24px 0 40px}.hero{padding:22px 18px;margin-bottom:22px;border-radius:13px}.hero h1{font-size:29px;line-height:1.25}.hero>p:not(.eyebrow){font-size:14px;line-height:1.7}.stats{margin-top:14px}.filters{display:grid;grid-template-columns:1fr;gap:9px}.filters input,.filters select{width:100%;min-width:0;height:46px;font-size:16px}.grid{grid-template-columns:minmax(0,1fr);gap:12px}.item{padding:14px;border-radius:13px}.item h2{font-size:16px;margin:10px 0 5px}.preview-image{height:auto;max-height:360px;min-height:190px;width:100%;object-fit:contain}.image-date{left:8px;bottom:8px;font-size:11px;padding:6px 8px}.item-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.item-actions a{text-align:center;margin-top:8px;padding:11px 8px;font-size:13px}.muted{font-size:12px}.site-footer{padding:30px 14px 38px}.footer-avatar{width:58px;height:58px}}
+@media(min-width:390px) and (max-width:600px){.preview-image{max-height:420px}}
+@media(prefers-reduced-motion:no-preference){.item{transition:transform .16s ease,border-color .16s ease}.item:hover{transform:translateY(-2px);border-color:#28516f}}
