@@ -21,7 +21,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import os, json, shutil, zipfile
-          from datetime import datetime, timezone
+          from datetime import datetime\n          from zoneinfo import ZoneInfo
           incoming = "incoming"
           target = "images/vocabulary"
           os.makedirs(incoming, exist_ok=True)
@@ -72,7 +72,7 @@ jobs:
                   "title": stem.replace("English_B5_", "").replace("_", " "),
                   "type": kind,
                   "file": name,
-                  "date": datetime.fromtimestamp(os.path.getmtime(os.path.join(target,name)), timezone.utc).date().isoformat()
+                  "date": datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat()
               })
           os.makedirs("data", exist_ok=True)
           with open("data/manifest.json", "w", encoding="utf-8") as f:
