@@ -26,7 +26,7 @@ jobs:
           target = "images/vocabulary"
           os.makedirs(incoming, exist_ok=True)
           os.makedirs(target, exist_ok=True)
-          allowed = {".jpg", ".jpeg", ".png", ".webp"}
+          allowed = {".jpg", ".jpeg", ".png", ".webp", ".svg"}
           for name in sorted(os.listdir(incoming)):
               src = os.path.join(incoming, name)
               if not os.path.isfile(src):
@@ -81,7 +81,7 @@ jobs:
                   "title": previous.get("title", stem.replace("English_B5_", "").replace("_", " ")),
                   "type": previous.get("type", kind),
                   "file": name,
-                  "generated_at": previous.get("generated_at")
+                  "generated_at": previous.get("generated_at") or datetime.now(ZoneInfo("Asia/Shanghai")).isoformat()
               })
           os.makedirs("data", exist_ok=True)
           with open("data/manifest.json", "w", encoding="utf-8") as f:
