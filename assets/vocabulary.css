@@ -52,3 +52,24 @@ aside b{color:var(--fg)}aside p{margin:5px 0 0}
 .pagination button:disabled{opacity:.38;cursor:not-allowed}
 .page-summary{width:100%;text-align:center;color:var(--fg-muted);font-size:12px;margin-top:3px}
 @media(max-width:600px){.pagination{gap:6px;margin:20px 0}.pagination button{min-width:40px;height:40px;padding:0 10px}.page-summary{font-size:11px}}
+
+/* Hero title and archive count on one line */
+.hero-heading{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.hero-heading h1{margin:12px 0}
+.hero-heading .stats{margin:0 2px 0 0;white-space:nowrap;text-align:right}
+.author-name{margin:0 0 7px!important;font-size:13px!important;color:var(--fg-muted)!important}
+/* Keep search and type filter side by side on phones */
+@media(max-width:600px){
+  .hero-heading{gap:10px}
+  .hero-heading h1{font-size:clamp(22px,6vw,29px);min-width:0}
+  .hero-heading .stats{font-size:12px}
+  .hero-heading .stats b{font-size:24px}
+  .filters{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(112px,1fr);gap:8px;align-items:center}
+  .filters input,.filters select{width:100%;min-width:0;height:44px;padding:0 9px;font-size:14px}
+}
+@media(max-width:360px){
+  .hero-heading h1{font-size:21px}
+  .hero-heading .stats b{font-size:21px}
+  .filters{grid-template-columns:minmax(0,1.45fr) minmax(105px,1fr);gap:6px}
+  .filters input,.filters select{font-size:13px;padding:0 7px}
+}
