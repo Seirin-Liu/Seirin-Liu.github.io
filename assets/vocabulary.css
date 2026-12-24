@@ -43,3 +43,12 @@ aside b{color:var(--fg)}aside p{margin:5px 0 0}
 @media(max-width:600px){header{height:auto;min-height:58px;padding:10px 14px;gap:10px}header .brand{font-size:15px}header span{font-size:10px;text-align:right;line-height:1.4}main{width:calc(100% - 28px);padding:24px 0 40px}.hero{padding:22px 18px;margin-bottom:22px;border-radius:13px}.hero h1{font-size:29px;line-height:1.25}.hero>p:not(.eyebrow){font-size:14px;line-height:1.7}.stats{margin-top:14px}.filters{display:grid;grid-template-columns:1fr;gap:9px}.filters input,.filters select{width:100%;min-width:0;height:46px;font-size:16px}.grid{grid-template-columns:minmax(0,1fr);gap:12px}.item{padding:14px;border-radius:13px}.item h2{font-size:16px;margin:10px 0 5px}.preview-image{height:auto;max-height:360px;min-height:190px;width:100%;object-fit:contain}.image-date{left:8px;bottom:8px;font-size:11px;padding:6px 8px}.item-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}.item-actions a{text-align:center;margin-top:8px;padding:11px 8px;font-size:13px}.muted{font-size:12px}.site-footer{padding:30px 14px 38px}.footer-avatar{width:58px;height:58px}}
 @media(min-width:390px) and (max-width:600px){.preview-image{max-height:420px}}
 @media(prefers-reduced-motion:no-preference){.item{transition:transform .16s ease,border-color .16s ease}.item:hover{transform:translateY(-2px);border-color:#28516f}}
+
+/* Gallery pagination */
+.pagination{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:26px 0 8px}
+.pagination[hidden]{display:none}
+.pagination button{min-width:38px;height:38px;padding:0 12px;border:1px solid var(--border);border-radius:9px;background:var(--bg-soft);color:var(--fg);font:inherit;font-size:13px;cursor:pointer}
+.pagination button:hover:not(:disabled),.pagination button.active{border-color:var(--brand);background:rgba(14,165,233,.16);color:#7dd3fc}
+.pagination button:disabled{opacity:.38;cursor:not-allowed}
+.page-summary{width:100%;text-align:center;color:var(--fg-muted);font-size:12px;margin-top:3px}
+@media(max-width:600px){.pagination{gap:6px;margin:20px 0}.pagination button{min-width:40px;height:40px;padding:0 10px}.page-summary{font-size:11px}}
