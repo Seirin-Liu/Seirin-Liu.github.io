@@ -21,7 +21,8 @@ jobs:
         run: |
           python3 - <<'PY'
           import os, json, shutil, zipfile
-          from datetime import datetime\n          from zoneinfo import ZoneInfo
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
           incoming = "incoming"
           target = "images/vocabulary"
           os.makedirs(incoming, exist_ok=True)
