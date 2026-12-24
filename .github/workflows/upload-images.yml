@@ -60,6 +60,14 @@ jobs:
                           i += 1
                       dst = os.path.join(target, f"{stem}_{i}{suffix}")
                   shutil.move(src, dst)
+          old_records = {}
+          manifest_path = "data/manifest.json"
+          if os.path.exists(manifest_path):
+              try:
+                  with open(manifest_path, encoding="utf-8") as f:
+                      old_records = {x.get("file"): x for x in json.load(f) if x.get("file")}
+              except Exception:
+                  old_records = {}
           records = []
           for name in sorted(os.listdir(target)):
               ext = os.path.splitext(name)[1].lower()
@@ -68,11 +76,12 @@ jobs:
               stem = os.path.splitext(name)[0]
               low = stem.lower()
               kind = "full" if ("combined" in low or "full" in low) else ("bottom" if ("bottom" in low or "下半" in stem) else "top")
+              previous = old_records.get(name, {})
               records.append({
-                  "title": stem.replace("English_B5_", "").replace("_", " "),
-                  "type": kind,
+                  "title": previous.get("title", stem.replace("English_B5_", "").replace("_", " ")),
+                  "type": previous.get("type", kind),
                   "file": name,
-                  "date": datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat()
+                  "generated_at": previous.get("generated_at")
               })
           os.makedirs("data", exist_ok=True)
           with open("data/manifest.json", "w", encoding="utf-8") as f:
